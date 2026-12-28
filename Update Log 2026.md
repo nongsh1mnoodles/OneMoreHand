@@ -1,6 +1,6 @@
 v0.1 Beta: Created the script.
 
-Added UI elements
+Added UI elements 
 Added basic reading of the board
 Created a database of players
 
