@@ -30,8 +30,8 @@
 
 1. Install the [Tampermonkey browser extension](https://www.tampermonkey.net/).
 2. Open the Tampermonkey Dashboard.
-3. Download `scriptV1.js` from the repository.
-4. Drag and drop `scriptV1.js` into the Tampermonkey Dashboard.
+3. Download `v0.3 BETA.js` from the repository.
+4. Drag and drop `v0.3 BETA.js` into the Tampermonkey Dashboard.
 5. Confirm that the script has been added and enabled.
 
 One More Hand should now be ready to use.
