@@ -21,3 +21,10 @@ v0.3 Beta:
 - Bet size buttons — Extra sizes sit above Torn’s controls: preflop 2 / 2.5 / 3 / 4 BB (or 7 / 8 / 10 BB facing a raise); postflop 1/3, 1/2, 2/3, pot, 150%, all-in
 - Suggested size is highlighted
 - UI polished + added animations — Light panel entrance, equity pops, advice flashes, and button hover motion
+
+v0.4 Beta:
+
+- Added stats for yourself — advice on areas to improve on and how to improve.
+- Fixed UI clipping on parts of the player labels.
+- Added strategies to counter the top players of the table.
+- Quality of life button placement changes.
