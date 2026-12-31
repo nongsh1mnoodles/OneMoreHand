@@ -28,3 +28,15 @@ v0.4 Beta:
 - Fixed UI clipping on parts of the player labels.
 - Added strategies to counter the top players of the table.
 - Quality of life button placement changes.
+
+
+
+**_WE'RE OUT OF BETA TESTING!_**
+
+v0.5:
+
+Fixed your stats not working — Same stats script as opponents (hands, VPIP, PFR, 3-bet, limps, aggression, post-flop bets, folds/calls/raises). Your name is saved and "You" in the log is counted on that profile.
+
+Odds tab — Your draw outs and hit chance, how often each hand type is still in the deck, and a value/pair/draw/air read on everyone still in the pot, based on their stats and whether their bet size matches this script.
+
+Fixed the bet buttons not showing the correct price number and using BB raw numbers instead.
